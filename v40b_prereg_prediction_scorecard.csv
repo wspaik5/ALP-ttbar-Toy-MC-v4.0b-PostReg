@@ -1,0 +1,17 @@
+ID,Tier,Description,Criterion,Value,Status
+G0,Gate,Reproduction of the published v4.0 VELO rows (seeds 250-299) by configuration A1,,,PASS
+G1,Gate,Structural and worker-state checks per configuration (seeds 350-399),,,PASS
+G2,Gate,Ceiling criterion,,,PASS
+C1,Core,Lighter material leaves the fraction sent to the full fit unchanged when only the conversion probability changes,"|f_fit^A0.1 - f_fit^A1| < 0.02 (ho, 0.97)","[0.8281981965, 0.8293250286, 0.0011268321]",CONFIRMED
+C2,Core,The 3% held-out cost stays under 1% in every configuration,"rho_ho(0.97) < 1.01 for A1, A0.5, A0.25, A0.1, B0.5, B0.25, B0.1","[1.0049741821, 1.0047991083, 1.005093653, 1.0053819386, 1.0045915609, 1.0058100697, 1.0056148219]",CONFIRMED
+C3,Core,Lighter material reduces the selected background of the full tag,mean B_full^A0.1 < mean B_full^A1,"[1.972, 0.628]",REFUTED
+C4,Core,Scaling multiple scattering as well has no practical effect on the full-fit fraction,"|f_fit^B(s) - f_fit^A(s)| < 0.02 for s = 0.5, 0.25, 0.1 (ho, 0.97)","[0.0041654273, 0.0060193678, 0.0069712233]",CONFIRMED
+S1,Secondary,Fewer candidates reach the full fit in absolute terms when material is lighter,"mean n_fit^A0.1 < mean n_fit^A0.5 < mean n_fit^A1 (ho, 0.97)","[1551.08, 7738.32, 15458.4]",CONFIRMED
+S2,Secondary,Mean achieved signal retention at the 3% budget is at least 96.5% in every configuration,eps1_ho(0.97) >= 0.965 for all seven configurations,"[0.9693886607, 0.9693886607, 0.9693886607, 0.9693886607, 0.9692412418, 0.9692483277, 0.9693005961]",CONFIRMED
+S3,Secondary,A1 replicates the v4.0 VELO full-fit fraction on new seeds,"|f_fit^A1 - 0.8294| < 0.02 (ho, 0.97)","[0.8293250286, 6.37297e-05]",CONFIRMED
+S4,Secondary,Scaling multiple scattering as well changes the 3% cost by less than 0.2 percentage points,"|rho^B_ho(s) - rho^A_ho(s)| < 0.002 for s = 0.5, 0.25, 0.1 (0.97)","[0.0002075474, 0.0007164167, 0.0002328833]",CONFIRMED
+S5,Secondary,The weighted conversion yield scales with the material budget (thin-layer limit),0.09 < mean w_conv^A0.1 / mean w_conv^A1 < 0.11,0.1004757633,CONFIRMED
+S6,Secondary,The 2% held-out cost stays under 0.5% at the lightest material,rho^A0.1_ho(0.98) < 1.005,1.0046320984,CONFIRMED
+D1,Diagnostic,Lighter material reduces the 3% held-out cost at the largest overlay,"rho^A0.1_ho(0.97, x = 400) < rho^A1_ho(0.97, x = 400)","[1.0116919505, 1.0115936782]",REFUTED
+D2,Diagnostic,Mean retention deviates from every held-out target by less than 0.5 pp in every configuration,max over configurations and eps* of |eps1_ho - eps*| < 0.005,0.0007716497,CONFIRMED
+OVERALL,,Overall verdict,,,PARTIAL
